@@ -1,6 +1,6 @@
 # 代码结构
 
-分成两部分，可以通过执行app.sh来初始化，如果需要不一样可以自行修改
+分成两部分，可以通过执行[app.sh](https://github.com/lusess123/akvue/blob/master/apps.sh)来初始化，如果需要不一样可以自行修改
 
 ## akvue  
 
