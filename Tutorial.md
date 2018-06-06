@@ -4,14 +4,16 @@
 
 ## akvue  
 
-托管在github
+托管在外网的github
 这部分代码属于基础设施，以业务无关，稳定以后会发布到npm
 ak-host是环境宿主
+包含了两个事例应用，一个是sdk,一个是数仓
+ak-app开头的包表示应用，程序会单独打成一个包
 
 ## 应用的packages
 
 托管在内网的gitlib
-通过sparsecheckout来获取自己需要的包
+通过sparse checkout来获取自己需要的包
 
 # 现存问题
 
@@ -23,6 +25,10 @@ ak-host是环境宿主
 ## 懒加载
 
   目前不支持
+
+## 应用排序
+
+  过几天就支持
 
 
 
